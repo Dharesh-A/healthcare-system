@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+
+services:
+  user-service:
+    url: http://localhost:8081
+  appointment-service:
+    url: http://localhost:8082
+  wellness-service:
+    url: http://localhost:8083
